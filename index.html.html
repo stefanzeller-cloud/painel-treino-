@@ -1,0 +1,1278 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Painel de Treino Adaptativo</title>
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Treino">
+<meta name="theme-color" content="#134a8a">
+<link rel="apple-touch-icon" href="data:image/png;base64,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">
+<link rel="icon" href="data:image/png;base64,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">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --blue-950:#0b2a52;
+    --blue-800:#134a8a;
+    --blue-600:#2f6fd6;
+    --blue-500:#4a8fe8;
+    --blue-300:#8fc2f5;
+    --blue-100:#e4f1fd;
+    --sky-50:#f3f9ff;
+    --teal-500:#12b3a8;
+    --teal-100:#d7f6f3;
+    --amber-500:#f5a524;
+    --coral-500:#f2685b;
+    --white:#ffffff;
+    --ink-900:#122238;
+    --ink-600:#4c6079;
+    --ink-400:#8298b3;
+    --line:#d7e6f8;
+    --radius-lg:22px;
+    --radius-md:14px;
+    --radius-sm:9px;
+    --shadow:0 12px 32px -14px rgba(21,66,130,0.28);
+    --shadow-sm:0 4px 14px -6px rgba(21,66,130,0.22);
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    font-family:'Inter',sans-serif;
+    color:var(--ink-900);
+    background:
+      radial-gradient(1200px 600px at 10% -10%, #cfe6fc 0%, transparent 60%),
+      radial-gradient(1000px 700px at 110% 10%, #bcdcfb 0%, transparent 55%),
+      linear-gradient(180deg,var(--sky-50) 0%, var(--blue-100) 45%, #d9ecfc 100%);
+    min-height:100vh;
+    padding:28px 18px 60px;
+  }
+  .app{max-width:960px;margin:0 auto;}
+  header.hero{
+    background:linear-gradient(120deg,var(--blue-950) 0%, var(--blue-800) 45%, var(--blue-600) 100%);
+    border-radius:var(--radius-lg);
+    padding:28px 30px;
+    color:var(--white);
+    box-shadow:var(--shadow);
+    position:relative;
+    overflow:hidden;
+  }
+  header.hero::after{
+    content:"";
+    position:absolute; right:-60px; top:-60px; width:220px; height:220px;
+    background:radial-gradient(circle, rgba(255,255,255,0.18) 0%, transparent 70%);
+  }
+  header.hero h1{
+    font-family:'Poppins',sans-serif;
+    font-size:26px;
+    margin:0 0 6px;
+    letter-spacing:.2px;
+  }
+  header.hero p{margin:0; color:var(--blue-100); font-size:14px; max-width:520px;}
+  .metas-row{display:flex; gap:14px; margin-top:20px; flex-wrap:wrap;}
+  .meta-chip{
+    background:rgba(255,255,255,0.14);
+    border:1px solid rgba(255,255,255,0.28);
+    border-radius:999px;
+    padding:8px 16px;
+    font-size:13px;
+    display:flex; align-items:center; gap:8px;
+    backdrop-filter:blur(4px);
+  }
+  .meta-chip .dot{width:8px;height:8px;border-radius:50%;background:var(--amber-500);}
+  .meta-chip.ok .dot{background:#54e6b8;}
+
+  nav.tabs{
+    display:flex; gap:8px; margin:22px 0 20px; flex-wrap:wrap;
+  }
+  nav.tabs button{
+    font-family:'Inter',sans-serif;
+    font-weight:600;
+    font-size:13.5px;
+    border:none;
+    padding:11px 18px;
+    border-radius:999px;
+    cursor:pointer;
+    background:var(--white);
+    color:var(--ink-600);
+    box-shadow:var(--shadow-sm);
+    transition:all .18s ease;
+  }
+  nav.tabs button:hover{color:var(--blue-800);}
+  nav.tabs button.active{
+    background:linear-gradient(120deg,var(--blue-600),var(--blue-800));
+    color:#fff;
+    box-shadow:0 10px 22px -8px rgba(47,111,214,0.55);
+  }
+
+  section.tab{display:none; animation:fade .25s ease;}
+  section.tab.active{display:block;}
+  @keyframes fade{from{opacity:0; transform:translateY(4px);} to{opacity:1; transform:translateY(0);}}
+
+  .card{
+    background:var(--white);
+    border-radius:var(--radius-lg);
+    padding:22px 24px;
+    box-shadow:var(--shadow-sm);
+    margin-bottom:18px;
+    border:1px solid rgba(210,228,250,0.7);
+  }
+  .card h2{
+    font-family:'Poppins',sans-serif;
+    font-size:17px;
+    margin:0 0 4px;
+    color:var(--blue-950);
+  }
+  .card .sub{font-size:12.5px; color:var(--ink-400); margin:0 0 16px;}
+
+  .progress-track{
+    height:10px; border-radius:999px; background:var(--blue-100); overflow:hidden;
+  }
+  .progress-fill{
+    height:100%; border-radius:999px;
+    background:linear-gradient(90deg,var(--teal-500),var(--blue-500));
+  }
+
+  table{width:100%; border-collapse:collapse; font-size:13px;}
+  th{
+    text-align:left; font-weight:600; color:var(--ink-400);
+    font-size:11.5px; text-transform:uppercase; letter-spacing:.4px;
+    padding:8px 10px; border-bottom:1px solid var(--line);
+  }
+  td{padding:10px 10px; border-bottom:1px solid #eef4fb; color:var(--ink-900);}
+  tr.semana-atual td{background:var(--blue-100);}
+  tr:last-child td{border-bottom:none;}
+  .badge{
+    display:inline-block; padding:3px 9px; border-radius:999px; font-size:11px; font-weight:600;
+  }
+  .badge.fase-base{background:#e4f1fd; color:var(--blue-800);}
+  .badge.fase-dev{background:var(--teal-100); color:#0b7f76;}
+  .badge.fase-esp{background:#fde8e0; color:#c14a2f;}
+  .badge.done{background:#d9f7ea; color:#0f8a5f;}
+  .badge.pend{background:#fdf2da; color:#a56a06;}
+
+  .stat-grid{display:grid; grid-template-columns:repeat(auto-fit,minmax(140px,1fr)); gap:12px; margin-top:6px;}
+  .stat-box{
+    background:linear-gradient(160deg,var(--sky-50),var(--blue-100));
+    border-radius:var(--radius-md);
+    padding:14px 16px;
+    border:1px solid var(--line);
+  }
+  .stat-box .label{font-size:11.5px; color:var(--ink-400); font-weight:600; text-transform:uppercase; letter-spacing:.3px;}
+  .stat-box .value{font-family:'Poppins',sans-serif; font-size:20px; color:var(--blue-950); margin-top:4px;}
+
+  form .field{margin-bottom:14px;}
+  form label{display:block; font-size:12.5px; font-weight:600; color:var(--ink-600); margin-bottom:6px;}
+  form input,form select,form textarea{
+    width:100%; padding:10px 12px; border-radius:var(--radius-sm);
+    border:1.5px solid var(--line); font-family:'Inter',sans-serif; font-size:14px;
+    background:var(--sky-50); color:var(--ink-900);
+  }
+  form input:focus,form select:focus{outline:none; border-color:var(--blue-500); background:#fff;}
+  .grid2{display:grid; grid-template-columns:1fr 1fr; gap:14px;}
+  .checkbox-row{display:flex; align-items:center; gap:9px; margin:4px 0 14px;}
+  .checkbox-row input{width:auto;}
+  .checkbox-row label{margin:0; font-size:13.5px;}
+  .escada-box{
+    background:var(--teal-100); border-radius:var(--radius-md); padding:14px 16px; margin-bottom:14px;
+    border:1px dashed #7fcfc7; display:none;
+  }
+  .escada-box.show{display:block;}
+  .escada-box h3{margin:0 0 10px; font-size:13px; color:#0b7f76; font-family:'Poppins',sans-serif;}
+
+  button.primary{
+    background:linear-gradient(120deg,var(--blue-600),var(--blue-800));
+    color:#fff; border:none; padding:12px 20px; border-radius:999px;
+    font-weight:700; font-size:14px; cursor:pointer; box-shadow:0 10px 20px -10px rgba(47,111,214,.6);
+    font-family:'Inter',sans-serif;
+  }
+  button.primary:hover{filter:brightness(1.06);}
+  button.secondary{
+    background:#fff; color:var(--blue-800); border:1.5px solid var(--blue-300);
+    padding:11px 18px; border-radius:999px; font-weight:700; font-size:13.5px; cursor:pointer;
+  }
+  button.secondary:hover{background:var(--blue-100);}
+
+  .row-actions{display:flex; gap:10px; margin-top:6px; flex-wrap:wrap;}
+
+  .empty{
+    text-align:center; padding:26px 10px; color:var(--ink-400); font-size:13.5px;
+  }
+
+  .hist-item{
+    display:flex; justify-content:space-between; align-items:center;
+    padding:11px 4px; border-bottom:1px solid #eef4fb; font-size:13.5px;
+  }
+  .hist-item:last-child{border-bottom:none;}
+  .hist-item .left{display:flex; flex-direction:column; gap:2px;}
+  .hist-item .left .tipo{font-weight:600; color:var(--blue-950);}
+  .hist-item .left .data{font-size:11.5px; color:var(--ink-400);}
+  .hist-item .right{text-align:right; font-weight:700; color:var(--blue-800);}
+  .hist-item .right .sub2{display:block; font-size:11px; font-weight:500; color:var(--ink-400);}
+
+  .toast{
+    position:fixed; bottom:24px; left:50%; transform:translateX(-50%);
+    background:var(--blue-950); color:#fff; padding:12px 22px; border-radius:999px;
+    font-size:13.5px; box-shadow:var(--shadow); z-index:50; opacity:0; pointer-events:none;
+    transition:opacity .25s ease, transform .25s ease;
+  }
+  .toast.show{opacity:1; transform:translateX(-50%) translateY(-6px);}
+
+  canvas#chartPeso, canvas#chartCorrida{width:100%; max-width:100%; height:200px;}
+
+  .aviso-banner{
+    background:linear-gradient(120deg,#fff3e0,#ffe6da);
+    border:1.5px solid #f2c48a;
+    border-radius:var(--radius-md);
+    padding:14px 16px;
+    margin-bottom:16px;
+    display:flex; align-items:flex-start; gap:10px;
+    font-size:13.5px; color:#8a4a10;
+  }
+  .aviso-banner .icon{font-size:18px; line-height:1;}
+  .aviso-banner button{
+    margin-left:auto; background:none; border:none; color:#8a4a10; font-weight:700; cursor:pointer;
+    font-size:13px; flex-shrink:0;
+  }
+  .treino-desc{
+    background:var(--sky-50); border-radius:var(--radius-md); padding:12px 14px; margin-bottom:8px;
+    border:1px solid var(--line); font-size:13px; line-height:1.5;
+  }
+  .treino-desc .dia{font-family:'Poppins',sans-serif; font-weight:700; color:var(--blue-800); font-size:13.5px; display:flex; align-items:center; gap:6px;}
+  .treino-desc .corpo{color:var(--ink-900); margin-top:4px;}
+  .treino-desc .escada-linha{color:#0b7f76; margin-top:3px;}
+  .delta-badge{font-size:11px; font-weight:700; padding:2px 8px; border-radius:999px; margin-left:6px;}
+  .delta-badge.melhor{background:#d9f7ea; color:#0f8a5f;}
+  .delta-badge.pior{background:#fde2da; color:#c1462f;}
+  .delta-badge.igual{background:#e4f1fd; color:var(--blue-800);}
+  .joelho-flag{color:#c1462f; font-weight:700; font-size:11.5px;}
+
+  @media(max-width:560px){
+    .grid2{grid-template-columns:1fr;}
+    header.hero h1{font-size:21px;}
+  }
+</style>
+</head>
+<body>
+<div class="app">
+
+  <header class="hero">
+    <h1>🏃 Painel de Treino Adaptativo</h1>
+    <p>Plano de 12 semanas rumo a 5&nbsp;km em menos de 30&nbsp;min e 10&nbsp;km em menos de 60&nbsp;min. O plano se recalcula sozinho a cada treino lançado.</p>
+    <div class="metas-row" id="metasRow"></div>
+  </header>
+
+  <nav class="tabs" id="tabsNav">
+    <button data-tab="plano" class="active">Plano</button>
+    <button data-tab="corrida">Corrida + Escadaria</button>
+    <button data-tab="natacao">Natação</button>
+    <button data-tab="calistenia">Calistenia</button>
+    <button data-tab="peso">Peso</button>
+  </nav>
+
+  <!-- PLANO -->
+  <section class="tab active" id="tab-plano">
+    <div id="avisoBanner"></div>
+    <div class="card">
+      <h2>Progresso geral</h2>
+      <p class="sub">Semana atual e evolução do pace-alvo ao longo do plano.</p>
+      <div class="progress-track"><div class="progress-fill" id="progressoGeral" style="width:0%"></div></div>
+      <div class="stat-grid" id="planoStats"></div>
+    </div>
+    <div class="card">
+      <h2>Plano de 12 semanas — detalhe por treino</h2>
+      <p class="sub">Sábado (qualidade + escadaria Bento Simão) e domingo (rodagem longa). Tempos e nº de subidas se ajustam sozinhos conforme seus resultados reais.</p>
+      <div id="listaPlano"></div>
+    </div>
+  </section>
+
+  <!-- CORRIDA + ESCADARIA -->
+  <section class="tab" id="tab-corrida">
+    <div class="card">
+      <h2>Lançar treino de corrida</h2>
+      <p class="sub">Vincule a um treino do plano (recomendado) ou registre um treino livre. A escadaria é opcional, no mesmo lançamento.</p>
+      <form id="formCorrida">
+        <div class="field">
+          <label>Vincular a treino do plano</label>
+          <select id="corVinculo"></select>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>Distância (km)</label>
+            <input type="number" id="corDistancia" step="0.01" min="0" required>
+          </div>
+          <div class="field">
+            <label>Tempo (mm:ss)</label>
+            <input type="text" id="corTempo" placeholder="ex: 32:15" required>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>Data</label>
+            <input type="date" id="corData" required>
+          </div>
+          <div class="field">
+            <label>FC média (bpm, opcional)</label>
+            <input type="number" id="corFC" min="0">
+          </div>
+        </div>
+        <div class="field">
+          <label>Percepção de esforço — RPE (1 fácil a 10 máximo, opcional)</label>
+          <input type="number" id="corRPE" min="1" max="10">
+        </div>
+        <div class="checkbox-row">
+          <input type="checkbox" id="corDorJoelho">
+          <label for="corDorJoelho">Senti dor ou desconforto no joelho neste treino</label>
+        </div>
+        <div class="checkbox-row">
+          <input type="checkbox" id="corTemEscada">
+          <label for="corTemEscada">Incluir subida de escadaria neste treino</label>
+        </div>
+        <div class="escada-box" id="escadaBox">
+          <h3>🪜 Escadaria</h3>
+          <div class="grid2">
+            <div class="field">
+              <label>Nº de subidas (séries)</label>
+              <input type="number" id="escSeries" min="0">
+            </div>
+            <div class="field">
+              <label>Degraus por subida (opcional)</label>
+              <input type="number" id="escDegraus" min="0">
+            </div>
+          </div>
+          <div class="field">
+            <label>Tempo total na escadaria (mm:ss, opcional)</label>
+            <input type="text" id="escTempo" placeholder="ex: 08:30">
+          </div>
+        </div>
+        <div class="row-actions">
+          <button type="submit" class="primary">Registrar treino</button>
+        </div>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>Estatísticas &amp; exportação</h2>
+      <p class="sub">Resumo dos últimos 10 treinos de corrida.</p>
+      <div class="stat-grid" id="corridaStats"></div>
+      <div class="row-actions">
+        <button class="secondary" id="btnExportar">📤 Exportar para análise (PNG)</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Evolução do pace</h2>
+      <p class="sub">Pace real de cada treino ao longo do tempo (linha tracejada = pace-alvo do dia).</p>
+      <canvas id="chartCorrida" width="880" height="200"></canvas>
+    </div>
+
+    <div class="card">
+      <h2>Histórico de corridas</h2>
+      <div id="corridaHist"></div>
+    </div>
+  </section>
+
+  <!-- NATAÇÃO -->
+  <section class="tab" id="tab-natacao">
+    <div class="card">
+      <h2>Lançar treino de natação</h2>
+      <form id="formNatacao">
+        <div class="grid2">
+          <div class="field">
+            <label>Distância (m)</label>
+            <input type="number" id="natDistancia" min="0" required>
+          </div>
+          <div class="field">
+            <label>Tempo (mm:ss)</label>
+            <input type="text" id="natTempo" placeholder="ex: 25:00" required>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>Estilo (opcional)</label>
+            <select id="natEstilo">
+              <option value="">—</option>
+              <option>Livre</option>
+              <option>Costas</option>
+              <option>Peito</option>
+              <option>Borboleta</option>
+              <option>Misto</option>
+            </select>
+          </div>
+          <div class="field">
+            <label>Data</label>
+            <input type="date" id="natData" required>
+          </div>
+        </div>
+        <div class="row-actions">
+          <button type="submit" class="primary">Registrar treino</button>
+        </div>
+      </form>
+    </div>
+    <div class="card">
+      <h2>Estatísticas</h2>
+      <div class="stat-grid" id="natacaoStats"></div>
+    </div>
+    <div class="card">
+      <h2>Histórico de natação</h2>
+      <div id="natacaoHist"></div>
+    </div>
+  </section>
+
+  <!-- CALISTENIA -->
+  <section class="tab" id="tab-calistenia">
+    <div class="card">
+      <h2>Lançar treino de calistenia</h2>
+      <form id="formCalistenia">
+        <div class="field">
+          <label>Exercício</label>
+          <select id="calExercicio">
+            <option>Flexões</option>
+            <option>Barra fixa</option>
+            <option>Dips (paralelas)</option>
+            <option>Abdominais</option>
+            <option>Prancha</option>
+            <option>Agachamento livre</option>
+            <option>Muscle-up</option>
+            <option>Outro</option>
+          </select>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>Séries</label>
+            <input type="number" id="calSeries" min="0" required>
+          </div>
+          <div class="field">
+            <label>Repetições (ou segundos, se prancha)</label>
+            <input type="number" id="calReps" min="0" required>
+          </div>
+        </div>
+        <div class="grid2">
+          <div class="field">
+            <label>Carga adicional (kg, opcional)</label>
+            <input type="number" id="calCarga" min="0" step="0.5">
+          </div>
+          <div class="field">
+            <label>Data</label>
+            <input type="date" id="calData" required>
+          </div>
+        </div>
+        <div class="row-actions">
+          <button type="submit" class="primary">Registrar treino</button>
+        </div>
+      </form>
+    </div>
+    <div class="card">
+      <h2>Histórico de calistenia</h2>
+      <div id="calisteniaHist"></div>
+    </div>
+  </section>
+
+  <!-- PESO -->
+  <section class="tab" id="tab-peso">
+    <div class="card">
+      <h2>Lançar peso corporal</h2>
+      <form id="formPeso">
+        <div class="grid2">
+          <div class="field">
+            <label>Peso (kg)</label>
+            <input type="number" id="pesoValor" step="0.1" min="0" required>
+          </div>
+          <div class="field">
+            <label>Data</label>
+            <input type="date" id="pesoData" required>
+          </div>
+        </div>
+        <div class="field">
+          <label>Observação (opcional)</label>
+          <input type="text" id="pesoObs" placeholder="ex: em jejum">
+        </div>
+        <div class="row-actions">
+          <button type="submit" class="primary">Registrar peso</button>
+        </div>
+      </form>
+    </div>
+    <div class="card">
+      <h2>Evolução</h2>
+      <canvas id="chartPeso" width="880" height="200"></canvas>
+    </div>
+    <div class="card">
+      <h2>Histórico de peso</h2>
+      <div id="pesoHist"></div>
+    </div>
+  </section>
+
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script>
+/* ============ UTILITÁRIOS ============ */
+const $ = (id) => document.getElementById(id);
+
+function fmtMMSS(totalSeg){
+  totalSeg = Math.round(totalSeg);
+  const m = Math.floor(totalSeg/60);
+  const s = totalSeg%60;
+  return String(m).padStart(2,'0')+':'+String(s).padStart(2,'0');
+}
+function parseMMSS(str){
+  if(!str) return null;
+  const parts = str.split(':').map(x=>parseInt(x,10));
+  if(parts.length!==2 || parts.some(isNaN)) return null;
+  return parts[0]*60+parts[1];
+}
+function todayISO(){ return new Date().toISOString().slice(0,10); }
+function fmtDataBR(iso){
+  const [y,m,d] = iso.split('-');
+  return `${d}/${m}/${y}`;
+}
+function showToast(msg){
+  const t = $('toast');
+  t.textContent = msg;
+  t.classList.add('show');
+  setTimeout(()=>t.classList.remove('show'), 2400);
+}
+
+/* ============ STORAGE ============ */
+/* localStorage do navegador — funciona em qualquer hospedagem própria (GitHub Pages, etc.),
+   diferente da API window.storage, que só existe dentro do ambiente do Claude. */
+const STORAGE_PREFIX = 'painel-treino:';
+
+async function storageGet(key, fallback){
+  try{
+    const raw = localStorage.getItem(STORAGE_PREFIX+key);
+    if(raw===null) return fallback;
+    return JSON.parse(raw);
+  }catch(e){
+    console.error('Falha ao ler', key, e);
+    return fallback;
+  }
+}
+async function storageSet(key, value){
+  try{
+    localStorage.setItem(STORAGE_PREFIX+key, JSON.stringify(value));
+  }catch(e){
+    console.error('Falha ao salvar', key, e);
+    showToast('⚠️ Não foi possível salvar os dados agora.');
+  }
+}
+
+/* ============ ESTADO ============ */
+let state = {
+  plano: [],
+  aviso: null,
+  corrida: [],
+  natacao: [],
+  calistenia: [],
+  peso: []
+};
+
+/* ============ GERAÇÃO DO PLANO BASE ============ */
+/*
+  Baseline real de Stefan (corrida de 4/jul): 5,24 km, trechos limpos a ~6'27"-6'29"/km.
+  Metas: 5 km < 30 min e 10 km < 60 min (pace 6:00/km em ambas), em até ~3 meses.
+  Estrutura fixa: só sábado e domingo correm (sem tempo livre na semana).
+  Sábado = treino de qualidade, sempre com a escadaria da Bento Simão (116 degraus / 20 m de ganho).
+  Domingo = rodagem longa, sem escadaria, ritmo mais confortável.
+  Semana 12 = teste dos dois objetivos.
+*/
+const ESCADA_DEGRAUS = 116;
+const ESCADA_GANHO_M = 20;
+
+function gerarPlanoBase(){
+  const semanas = [];
+  for(let s=1; s<=12; s++){
+    const prog = (s-1)/10; // 0 -> 1 nas semanas 1-11; semana 12 é teste
+
+    let fase, focoLabel;
+    if(s<=3){ fase='base'; focoLabel='Base — adaptação'; }
+    else if(s<=6){ fase='dev'; focoLabel='Desenvolvimento'; }
+    else if(s<=9){ fase='dev'; focoLabel='Específico'; }
+    else if(s<=11){ fase='esp'; focoLabel='Polimento'; }
+    else { fase='esp'; focoLabel='Semana de teste'; }
+
+    // Sábado — qualidade, distância sobe até 5km e some mantém, pace cai de 6:45 a 6:00/km
+    const distSab = s>=12 ? 5.0 : Math.min(5.0, +(4.0 + 0.25*(s-1)).toFixed(2));
+    const paceSab = s>=12 ? 360 : Math.round(405 - (405-360)*Math.min(prog,1));
+
+    // Domingo — rodagem longa, distância sobe até 10km, pace cai de 7:00 a 6:10/km
+    const distDom = s>=12 ? 10.0 : Math.min(10.0, +(6.0 + 0.5*(s-1)).toFixed(2));
+    const paceDom = s>=12 ? 360 : Math.round(420 - (420-370)*Math.min(prog,1));
+
+    // Escadaria — nº de subidas de 116 degraus, com semana de deload (11) e teste leve (12)
+    let subidas;
+    if(s<=2) subidas=3;
+    else if(s<=4) subidas=4;
+    else if(s<=6) subidas=5;
+    else if(s<=10) subidas=6;
+    else if(s===11) subidas=4;
+    else subidas=2;
+
+    semanas.push({
+      semana: s,
+      fase, focoLabel,
+      treinos: [
+        {
+          id:`s${s}-sab`, dia:'Sábado', tipo: s>=12 ? 'Teste 5 km' : 'Qualidade + escadaria',
+          distanciaAlvo: distSab,
+          tempoAlvoSeg: Math.round(distSab*paceSab),
+          escadaria: { subidas, degraus:ESCADA_DEGRAUS, ganhoM:ESCADA_GANHO_M },
+          concluido:false, real:null, dorJoelho:false
+        },
+        {
+          id:`s${s}-dom`, dia:'Domingo', tipo: s>=12 ? 'Teste 10 km' : 'Rodagem longa',
+          distanciaAlvo: distDom,
+          tempoAlvoSeg: Math.round(distDom*paceDom),
+          escadaria: null,
+          concluido:false, real:null, dorJoelho:false
+        },
+      ]
+    });
+  }
+  return semanas;
+}
+
+function descreverTreino(t, semanaNum){
+  const paceSeg = t.tempoAlvoSeg / t.distanciaAlvo;
+  let linha = `Correr <strong>${t.distanciaAlvo.toFixed(2).replace(/\.?0+$/,'')} km</strong> em até <strong>${fmtMMSS(t.tempoAlvoSeg)}</strong> (pace ≈ ${fmtMMSS(paceSeg)}/km).`;
+  if(t.escadaria){
+    linha += ` + <strong>${t.escadaria.subidas} subida${t.escadaria.subidas>1?'s':''}</strong> na escadaria da Bento Simão (${t.escadaria.degraus} degraus, ${t.escadaria.ganhoM} m de ganho) — trote/caminhada forte na subida, descida em recuperação.`;
+  }
+  return linha;
+}
+
+/* ============ RECÁLCULO ADAPTATIVO ============ */
+function semanaAtualIndex(plano){
+  for(let i=0;i<plano.length;i++){
+    if(plano[i].treinos.some(t=>!t.concluido)) return i;
+  }
+  return plano.length-1;
+}
+
+function recalcularPlano(treinoRecemLancado){
+  const plano = state.plano;
+  const idxAtual = semanaAtualIndex(plano);
+  state.aviso = null;
+
+  // coleta os treinos concluídos do plano (com tempo real) para medir desempenho
+  const concluidos = [];
+  plano.forEach(sem=>sem.treinos.forEach(t=>{ if(t.concluido && t.real) concluidos.push(t); }));
+  const ultimos = concluidos.slice(-3);
+  if(ultimos.length===0) return;
+
+  // desvio > 0 = mais lento que o previsto; desvio < 0 = mais rápido que o previsto
+  const desvios = ultimos.map(t => (t.real - t.tempoAlvoSeg) / t.tempoAlvoSeg);
+  const desvioMedio = desvios.reduce((a,b)=>a+b,0)/desvios.length;
+  const dorRecente = ultimos.some(t=>t.dorJoelho);
+
+  const MIN_PACE = 330;  // 5:30/km piso de segurança
+  const MAX_PACE = 480;  // 8:00/km teto
+
+  let ajuste = 1; // multiplicador aplicado ao tempo-alvo (>1 = mais tempo/mais fácil, <1 = menos tempo/mais rápido)
+  let motivo = null;
+
+  if(dorRecente){
+    ajuste = 1.06;
+    motivo = `Você sinalizou dor/desconforto no joelho em um treino recente. Deixei o ritmo-alvo das próximas semanas mais conservador e reduzi o número de subidas na escadaria para proteger a articulação. Se a dor persistir, vale pausar e avaliar com um profissional antes de seguir.`;
+  } else if(desvioMedio > 0.12){
+    ajuste = 1 + Math.min(desvioMedio*0.5, 0.10);
+    motivo = `Seus últimos treinos ficaram em média ${(desvioMedio*100).toFixed(0)}% mais lentos que o previsto. Recalculei o plano com uma progressão mais suave para as próximas semanas — melhor consolidar do que forçar.`;
+  } else if(desvioMedio < -0.08){
+    ajuste = 1 + Math.max(desvioMedio*0.5, -0.08);
+    motivo = `Seus últimos treinos ficaram em média ${Math.abs(desvioMedio*100).toFixed(0)}% mais rápidos que o previsto. Puxei o ritmo-alvo das próximas semanas para acompanhar sua evolução.`;
+  }
+
+  if(motivo){
+    plano.forEach((sem, i)=>{
+      sem.treinos.forEach(t=>{
+        if(!t.concluido && i>=idxAtual){
+          let novoTempo = Math.round(t.tempoAlvoSeg * ajuste);
+          const paceCandidato = novoTempo/t.distanciaAlvo;
+          const paceClamp = Math.min(MAX_PACE, Math.max(MIN_PACE, paceCandidato));
+          novoTempo = Math.round(paceClamp*t.distanciaAlvo);
+          t.tempoAlvoSeg = novoTempo;
+          if(dorRecente && t.escadaria && t.escadaria.subidas>2){
+            t.escadaria.subidas = Math.max(2, t.escadaria.subidas-1);
+          }
+        }
+      });
+    });
+    state.aviso = motivo;
+  }
+}
+
+/* ============ METAS ============ */
+function checarMetas(){
+  const meta5 = state.corrida.some(t => t.distancia >= 4.9 && t.tempoSeg <= 30*60);
+  const meta10 = state.corrida.some(t => t.distancia >= 9.9 && t.tempoSeg <= 60*60);
+  return {meta5, meta10};
+}
+
+/* ============ RENDER: HEADER METAS ============ */
+function renderMetas(){
+  const {meta5, meta10} = checarMetas();
+  $('metasRow').innerHTML = `
+    <div class="meta-chip ${meta5?'ok':''}"><span class="dot"></span>5 km &lt; 30 min ${meta5?'— conquistada 🎉':''}</div>
+    <div class="meta-chip ${meta10?'ok':''}"><span class="dot"></span>10 km &lt; 60 min ${meta10?'— conquistada 🎉':''}</div>
+  `;
+}
+
+/* ============ RENDER: PLANO ============ */
+function renderAvisoBanner(){
+  const el = $('avisoBanner');
+  if(!state.aviso){ el.innerHTML=''; return; }
+  el.innerHTML = `
+    <div class="aviso-banner">
+      <span class="icon">⚠️</span>
+      <div>${state.aviso}</div>
+      <button id="btnFecharAviso" title="Dispensar aviso">✕</button>
+    </div>`;
+  $('btnFecharAviso').addEventListener('click', ()=>{
+    state.aviso = null;
+    renderAvisoBanner();
+  });
+}
+
+function deltaBadge(t){
+  if(!t.concluido) return '';
+  const desvio = (t.real - t.tempoAlvoSeg)/t.tempoAlvoSeg;
+  if(desvio <= -0.02) return `<span class="delta-badge melhor">${Math.abs(desvio*100).toFixed(0)}% mais rápido</span>`;
+  if(desvio >= 0.05) return `<span class="delta-badge pior">${(desvio*100).toFixed(0)}% mais lento</span>`;
+  return `<span class="delta-badge igual">dentro do previsto</span>`;
+}
+
+function renderPlano(){
+  const idxAtual = semanaAtualIndex(state.plano);
+  const totalTreinos = state.plano.length*2;
+  const feitos = state.plano.reduce((acc,s)=>acc+s.treinos.filter(t=>t.concluido).length,0);
+  const pct = Math.round((feitos/totalTreinos)*100);
+  $('progressoGeral').style.width = pct+'%';
+
+  renderAvisoBanner();
+
+  const semAtual = state.plano[idxAtual];
+  const paceAtualMedio = Math.round(semAtual.treinos.reduce((a,t)=>a+t.tempoAlvoSeg/t.distanciaAlvo,0)/2);
+
+  $('planoStats').innerHTML = `
+    <div class="stat-box"><div class="label">Semana atual</div><div class="value">${semAtual.semana} / 12</div></div>
+    <div class="stat-box"><div class="label">Treinos concluídos</div><div class="value">${feitos} / ${totalTreinos}</div></div>
+    <div class="stat-box"><div class="label">Pace-alvo médio (sem. atual)</div><div class="value">${fmtMMSS(paceAtualMedio)}/km</div></div>
+    <div class="stat-box"><div class="label">Fase</div><div class="value" style="font-size:15px;">${semAtual.focoLabel}</div></div>
+  `;
+
+  let html = '';
+  state.plano.forEach((sem,i)=>{
+    const badgeClass = sem.fase==='base' ? 'fase-base' : sem.fase==='dev' ? 'fase-dev' : 'fase-esp';
+    html += `<div style="margin:${i===0?'0':'18px'} 0 8px; display:flex; align-items:center; gap:10px;">
+      <strong style="font-family:'Poppins',sans-serif; color:var(--blue-950); font-size:14px;">Semana ${sem.semana}</strong>
+      <span class="badge ${badgeClass}">${sem.focoLabel}</span>
+      ${i===idxAtual?'<span class="badge done">semana atual</span>':''}
+    </div>`;
+    sem.treinos.forEach(t=>{
+      html += `<div class="treino-desc">
+        <div class="dia">${t.dia==='Sábado'?'🗓️':'🏁'} ${t.dia} — ${t.tipo}</div>
+        <div class="corpo">${descreverTreino(t, sem.semana)}</div>
+        ${t.concluido ? `<div class="escada-linha">✅ Realizado em ${fmtMMSS(t.real)} (pace ${fmtMMSS(t.real/t.distanciaAlvo)}/km) ${deltaBadge(t)} ${t.dorJoelho?'<span class="joelho-flag">⚠️ dor no joelho relatada</span>':''}</div>` : ''}
+      </div>`;
+    });
+  });
+  $('listaPlano').innerHTML = html;
+
+  // popula select de vínculo na aba corrida com os treinos pendentes da semana atual
+  const sel = $('corVinculo');
+  const atualOptions = semAtual.treinos.filter(t=>!t.concluido).map(t=>
+    `<option value="${t.id}">Semana ${semAtual.semana} — ${t.dia} · ${t.tipo} (${t.distanciaAlvo} km, alvo ${fmtMMSS(t.tempoAlvoSeg)})</option>`
+  ).join('');
+  sel.innerHTML = atualOptions + `<option value="">Treino livre (sem vínculo)</option>`;
+}
+
+/* ============ RENDER: CORRIDA ============ */
+function renderCorrida(){
+  const lista = [...state.corrida].sort((a,b)=> b.data.localeCompare(a.data));
+  const ultimos10 = lista.slice(0,10);
+
+  if(state.corrida.length===0){
+    $('corridaHist').innerHTML = `<div class="empty">Nenhum treino de corrida lançado ainda.</div>`;
+    $('corridaStats').innerHTML = `<div class="empty">Registre treinos para ver estatísticas.</div>`;
+  } else {
+    $('corridaHist').innerHTML = ultimos10.map(t=>`
+      <div class="hist-item">
+        <div class="left">
+          <span class="tipo">${t.tipo}${t.escadaria? ' + 🪜 escadaria':''}</span>
+          <span class="data">${fmtDataBR(t.data)} · ${t.distancia} km</span>
+        </div>
+        <div class="right">${fmtMMSS(t.paceReal)}/km <span class="sub2">${fmtMMSS(t.tempoSeg)}</span></div>
+      </div>
+    `).join('');
+
+    const melhorPace = Math.min(...state.corrida.map(t=>t.paceReal));
+    const totalKm = state.corrida.reduce((a,t)=>a+t.distancia,0);
+    $('corridaStats').innerHTML = `
+      <div class="stat-box"><div class="label">Melhor pace</div><div class="value">${fmtMMSS(melhorPace)}/km</div></div>
+      <div class="stat-box"><div class="label">Total percorrido</div><div class="value">${totalKm.toFixed(1)} km</div></div>
+      <div class="stat-box"><div class="label">Treinos lançados</div><div class="value">${state.corrida.length}</div></div>
+    `;
+  }
+  $('corData').value = $('corData').value || todayISO();
+  desenharGraficoCorrida();
+}
+
+function desenharGraficoCorrida(){
+  const canvas = $('chartCorrida');
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+  ctx.clearRect(0,0,W,H);
+  const lista = [...state.corrida].sort((a,b)=>a.data.localeCompare(b.data));
+  if(lista.length<2){
+    ctx.fillStyle = '#8298b3';
+    ctx.font = '13px Inter';
+    ctx.fillText('Lance pelo menos 2 treinos para ver a evolução do pace.', 16, H/2);
+    return;
+  }
+  const pad = 34;
+  const paces = lista.map(t=>t.paceReal);
+  const min = Math.min(...paces)-15;
+  const max = Math.max(...paces)+15;
+  const xStep = (W-pad*2)/(lista.length-1);
+  const yFor = (v)=> H-pad - ((v-min)/(max-min))*(H-pad*2);
+
+  ctx.strokeStyle = '#e4f1fd';
+  ctx.lineWidth = 1;
+  for(let i=0;i<=4;i++){
+    const y = pad + (H-pad*2)*i/4;
+    ctx.beginPath(); ctx.moveTo(pad,y); ctx.lineTo(W-pad,y); ctx.stroke();
+  }
+
+  // linha de meta (6:00/km = 360s)
+  if(360>=min && 360<=max){
+    ctx.strokeStyle = '#f2685b';
+    ctx.setLineDash([5,5]);
+    ctx.beginPath(); ctx.moveTo(pad, yFor(360)); ctx.lineTo(W-pad, yFor(360)); ctx.stroke();
+    ctx.setLineDash([]);
+    ctx.fillStyle = '#f2685b';
+    ctx.font = '11px Inter';
+    ctx.fillText('meta 6:00/km', W-pad-78, yFor(360)-6);
+  }
+
+  ctx.beginPath();
+  lista.forEach((t,i)=>{
+    const x = pad + xStep*i;
+    const y = yFor(t.paceReal);
+    if(i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+  });
+  const grad = ctx.createLinearGradient(0,0,W,0);
+  grad.addColorStop(0,'#2f6fd6');
+  grad.addColorStop(1,'#12b3a8');
+  ctx.strokeStyle = grad;
+  ctx.lineWidth = 2.5;
+  ctx.stroke();
+
+  lista.forEach((t,i)=>{
+    const x = pad + xStep*i;
+    const y = yFor(t.paceReal);
+    ctx.beginPath();
+    ctx.arc(x,y,3.5,0,Math.PI*2);
+    ctx.fillStyle = t.dorJoelho ? '#c1462f' : '#134a8a';
+    ctx.fill();
+  });
+}
+
+/* ============ RENDER: NATAÇÃO ============ */
+function renderNatacao(){
+  const lista = [...state.natacao].sort((a,b)=>b.data.localeCompare(a.data));
+  if(lista.length===0){
+    $('natacaoHist').innerHTML = `<div class="empty">Nenhum treino de natação lançado ainda.</div>`;
+    $('natacaoStats').innerHTML = `<div class="empty">Registre treinos para ver estatísticas.</div>`;
+  } else {
+    $('natacaoHist').innerHTML = lista.map(t=>`
+      <div class="hist-item">
+        <div class="left">
+          <span class="tipo">${t.estilo||'Natação'}</span>
+          <span class="data">${fmtDataBR(t.data)} · ${t.distancia} m</span>
+        </div>
+        <div class="right">${fmtMMSS(t.tempoSeg)}</div>
+      </div>
+    `).join('');
+    const totalM = lista.reduce((a,t)=>a+t.distancia,0);
+    $('natacaoStats').innerHTML = `
+      <div class="stat-box"><div class="label">Total nadado</div><div class="value">${totalM} m</div></div>
+      <div class="stat-box"><div class="label">Treinos lançados</div><div class="value">${lista.length}</div></div>
+    `;
+  }
+  $('natData').value = $('natData').value || todayISO();
+}
+
+/* ============ RENDER: CALISTENIA ============ */
+function renderCalistenia(){
+  const lista = [...state.calistenia].sort((a,b)=>b.data.localeCompare(a.data));
+  if(lista.length===0){
+    $('calisteniaHist').innerHTML = `<div class="empty">Nenhum treino de calistenia lançado ainda.</div>`;
+  } else {
+    $('calisteniaHist').innerHTML = lista.map(t=>`
+      <div class="hist-item">
+        <div class="left">
+          <span class="tipo">${t.exercicio}</span>
+          <span class="data">${fmtDataBR(t.data)}${t.carga? ' · +'+t.carga+' kg':''}</span>
+        </div>
+        <div class="right">${t.series}×${t.reps}</div>
+      </div>
+    `).join('');
+  }
+  $('calData').value = $('calData').value || todayISO();
+}
+
+/* ============ RENDER: PESO ============ */
+function renderPeso(){
+  const lista = [...state.peso].sort((a,b)=>a.data.localeCompare(b.data));
+  const listaDesc = [...lista].reverse();
+  if(lista.length===0){
+    $('pesoHist').innerHTML = `<div class="empty">Nenhum peso lançado ainda.</div>`;
+  } else {
+    $('pesoHist').innerHTML = listaDesc.map(p=>`
+      <div class="hist-item">
+        <div class="left">
+          <span class="tipo">${p.valor} kg</span>
+          <span class="data">${fmtDataBR(p.data)}${p.obs? ' · '+p.obs:''}</span>
+        </div>
+      </div>
+    `).join('');
+  }
+  desenharGraficoPeso(lista);
+  $('pesoData').value = $('pesoData').value || todayISO();
+}
+
+function desenharGraficoPeso(lista){
+  const canvas = $('chartPeso');
+  const ctx = canvas.getContext('2d');
+  const W = canvas.width, H = canvas.height;
+  ctx.clearRect(0,0,W,H);
+  if(lista.length<1){
+    ctx.fillStyle = '#8298b3';
+    ctx.font = '13px Inter';
+    ctx.fillText('Sem dados suficientes para o gráfico.', 16, H/2);
+    return;
+  }
+  const pad = 34;
+  const valores = lista.map(p=>p.valor);
+  const min = Math.min(...valores)-0.5;
+  const max = Math.max(...valores)+0.5;
+  const xStep = lista.length>1 ? (W-pad*2)/(lista.length-1) : 0;
+
+  // grade
+  ctx.strokeStyle = '#e4f1fd';
+  ctx.lineWidth = 1;
+  for(let i=0;i<=4;i++){
+    const y = pad + (H-pad*2)*i/4;
+    ctx.beginPath(); ctx.moveTo(pad,y); ctx.lineTo(W-pad,y); ctx.stroke();
+  }
+
+  // linha
+  ctx.beginPath();
+  lista.forEach((p,i)=>{
+    const x = pad + xStep*i;
+    const y = H-pad - ( (p.valor-min)/(max-min) )*(H-pad*2);
+    if(i===0) ctx.moveTo(x,y); else ctx.lineTo(x,y);
+  });
+  const grad = ctx.createLinearGradient(0,0,W,0);
+  grad.addColorStop(0,'#2f6fd6');
+  grad.addColorStop(1,'#12b3a8');
+  ctx.strokeStyle = grad;
+  ctx.lineWidth = 2.5;
+  ctx.stroke();
+
+  // pontos
+  lista.forEach((p,i)=>{
+    const x = pad + xStep*i;
+    const y = H-pad - ( (p.valor-min)/(max-min) )*(H-pad*2);
+    ctx.beginPath();
+    ctx.arc(x,y,3.5,0,Math.PI*2);
+    ctx.fillStyle = '#134a8a';
+    ctx.fill();
+  });
+}
+
+/* ============ RENDER GERAL ============ */
+function renderTudo(){
+  renderMetas();
+  renderPlano();
+  renderCorrida();
+  renderNatacao();
+  renderCalistenia();
+  renderPeso();
+}
+
+/* ============ TABS ============ */
+document.getElementById('tabsNav').addEventListener('click', (e)=>{
+  const btn = e.target.closest('button[data-tab]');
+  if(!btn) return;
+  document.querySelectorAll('nav.tabs button').forEach(b=>b.classList.remove('active'));
+  document.querySelectorAll('section.tab').forEach(s=>s.classList.remove('active'));
+  btn.classList.add('active');
+  $('tab-'+btn.dataset.tab).classList.add('active');
+});
+
+/* ============ FORM: CORRIDA ============ */
+$('corTemEscada').addEventListener('change', (e)=>{
+  $('escadaBox').classList.toggle('show', e.target.checked);
+});
+
+$('corVinculo').addEventListener('change', (e)=>{
+  const val = e.target.value;
+  if(!val) return;
+  const idxAtual = semanaAtualIndex(state.plano);
+  const t = state.plano[idxAtual].treinos.find(x=>x.id===val);
+  if(!t) return;
+  $('corDistancia').value = t.distanciaAlvo;
+  if(t.escadaria){
+    $('corTemEscada').checked = true;
+    $('escadaBox').classList.add('show');
+    $('escSeries').value = t.escadaria.subidas;
+    $('escDegraus').value = t.escadaria.degraus;
+  } else {
+    $('corTemEscada').checked = false;
+    $('escadaBox').classList.remove('show');
+  }
+});
+// pré-seleciona o primeiro treino pendente da semana atual ao abrir a aba
+document.querySelector('nav.tabs').addEventListener('click', (e)=>{
+  const btn = e.target.closest('button[data-tab="corrida"]');
+  if(btn) $('corVinculo').dispatchEvent(new Event('change'));
+});
+
+$('formCorrida').addEventListener('submit', async (e)=>{
+  e.preventDefault();
+  const distancia = parseFloat($('corDistancia').value);
+  const tempoSeg = parseMMSS($('corTempo').value);
+  const data = $('corData').value || todayISO();
+  const vinculoId = $('corVinculo').value;
+  const dorJoelho = $('corDorJoelho').checked;
+  const fc = parseInt($('corFC').value)||null;
+  const rpe = parseInt($('corRPE').value)||null;
+
+  if(!distancia || !tempoSeg){
+    showToast('⚠️ Preencha distância e tempo válidos (mm:ss).');
+    return;
+  }
+
+  let escadaria = null;
+  if($('corTemEscada').checked){
+    const series = parseInt($('escSeries').value)||0;
+    const degraus = parseInt($('escDegraus').value)||null;
+    const escTempoSeg = parseMMSS($('escTempo').value);
+    escadaria = { series, degraus, tempoSeg: escTempoSeg };
+  }
+
+  const paceReal = tempoSeg/distancia;
+  let tipo = 'Livre';
+  let semanaRef = null;
+
+  if(vinculoId){
+    const idxAtual = semanaAtualIndex(state.plano);
+    const t = state.plano[idxAtual].treinos.find(x=>x.id===vinculoId);
+    if(t){
+      t.concluido = true;
+      t.real = tempoSeg;
+      t.dorJoelho = dorJoelho;
+      tipo = `${t.dia} · ${t.tipo}`;
+      semanaRef = state.plano[idxAtual].semana;
+    }
+  }
+
+  state.corrida.push({
+    id: 'c'+Date.now(),
+    data, tipo, distancia, tempoSeg, paceReal, escadaria, semanaRef, dorJoelho, fc, rpe
+  });
+
+  if(vinculoId) recalcularPlano();
+
+  await storageSet('plano', state.plano);
+  await storageSet('treinos-corrida', state.corrida);
+
+  e.target.reset();
+  $('escadaBox').classList.remove('show');
+  renderTudo();
+  showToast(state.aviso ? '✅ Treino registrado — plano recalculado, veja o aviso na aba Plano.' : '✅ Treino registrado.');
+});
+
+/* ============ FORM: NATAÇÃO ============ */
+$('formNatacao').addEventListener('submit', async (e)=>{
+  e.preventDefault();
+  const distancia = parseFloat($('natDistancia').value);
+  const tempoSeg = parseMMSS($('natTempo').value);
+  const data = $('natData').value || todayISO();
+  const estilo = $('natEstilo').value;
+
+  if(!distancia || !tempoSeg){
+    showToast('⚠️ Preencha distância e tempo válidos (mm:ss).');
+    return;
+  }
+
+  state.natacao.push({ id:'n'+Date.now(), data, distancia, tempoSeg, estilo });
+  await storageSet('treinos-natacao', state.natacao);
+  e.target.reset();
+  renderNatacao();
+  showToast('✅ Treino de natação registrado.');
+});
+
+/* ============ FORM: CALISTENIA ============ */
+$('formCalistenia').addEventListener('submit', async (e)=>{
+  e.preventDefault();
+  const exercicio = $('calExercicio').value;
+  const series = parseInt($('calSeries').value);
+  const reps = parseInt($('calReps').value);
+  const carga = parseFloat($('calCarga').value)||null;
+  const data = $('calData').value || todayISO();
+
+  if(!series || !reps){
+    showToast('⚠️ Preencha séries e repetições.');
+    return;
+  }
+
+  state.calistenia.push({ id:'k'+Date.now(), data, exercicio, series, reps, carga });
+  await storageSet('treinos-calistenia', state.calistenia);
+  e.target.reset();
+  renderCalistenia();
+  showToast('✅ Treino de calistenia registrado.');
+});
+
+/* ============ FORM: PESO ============ */
+$('formPeso').addEventListener('submit', async (e)=>{
+  e.preventDefault();
+  const valor = parseFloat($('pesoValor').value);
+  const data = $('pesoData').value || todayISO();
+  const obs = $('pesoObs').value;
+
+  if(!valor){
+    showToast('⚠️ Preencha o peso.');
+    return;
+  }
+
+  state.peso.push({ id:'p'+Date.now(), data, valor, obs });
+  await storageSet('treinos-peso', state.peso);
+  e.target.reset();
+  renderPeso();
+  showToast('✅ Peso registrado.');
+});
+
+/* ============ EXPORTAR PNG ============ */
+$('btnExportar').addEventListener('click', ()=>{
+  if(state.corrida.length===0){
+    showToast('⚠️ Nenhum treino de corrida para exportar.');
+    return;
+  }
+  const lista = [...state.corrida].sort((a,b)=>b.data.localeCompare(a.data)).slice(0,10);
+  const melhorPace = Math.min(...state.corrida.map(t=>t.paceReal));
+  const totalKm = state.corrida.reduce((a,t)=>a+t.distancia,0);
+
+  const W = 820, H = 120 + lista.length*34 + 140;
+  const canvas = document.createElement('canvas');
+  canvas.width = W; canvas.height = H;
+  const ctx = canvas.getContext('2d');
+
+  // fundo gradiente
+  const bg = ctx.createLinearGradient(0,0,W,H);
+  bg.addColorStop(0,'#0b2a52');
+  bg.addColorStop(1,'#2f6fd6');
+  ctx.fillStyle = bg;
+  ctx.fillRect(0,0,W,H);
+
+  ctx.fillStyle = '#ffffff';
+  ctx.font = '700 22px Arial';
+  ctx.fillText('Relatório de Treinos — Corrida', 28, 42);
+  ctx.font = '13px Arial';
+  ctx.fillStyle = '#cfe0f7';
+  ctx.fillText('Gerado em ' + fmtDataBR(todayISO()), 28, 64);
+
+  // painel branco
+  const px = 24, py = 84, pw = W-48;
+  const ph = H-py-24;
+  ctx.fillStyle = '#ffffff';
+  roundRect(ctx, px, py, pw, ph, 16);
+  ctx.fill();
+
+  // stats destaque
+  ctx.fillStyle = '#122238';
+  ctx.font = '700 14px Arial';
+  ctx.fillText('Melhor pace: ' + fmtMMSS(melhorPace) + '/km', px+20, py+30);
+  ctx.fillText('Total percorrido: ' + totalKm.toFixed(1) + ' km', px+20, py+52);
+  ctx.fillText('Treinos no histórico: ' + state.corrida.length, px+20, py+74);
+
+  // tabela
+  let y = py+108;
+  ctx.font = '700 11px Arial';
+  ctx.fillStyle = '#4c6079';
+  ctx.fillText('DATA', px+20, y);
+  ctx.fillText('TIPO', px+140, y);
+  ctx.fillText('DIST.', px+320, y);
+  ctx.fillText('TEMPO', px+420, y);
+  ctx.fillText('PACE', px+540, y);
+  ctx.fillText('ESCADARIA', px+640, y);
+  y += 10;
+  ctx.strokeStyle = '#e4f1fd';
+  ctx.beginPath(); ctx.moveTo(px+18,y); ctx.lineTo(px+pw-18,y); ctx.stroke();
+
+  ctx.font = '13px Arial';
+  lista.forEach(t=>{
+    y += 30;
+    ctx.fillStyle = '#122238';
+    ctx.fillText(fmtDataBR(t.data), px+20, y);
+    ctx.fillText(t.tipo, px+140, y);
+    ctx.fillText(t.distancia + ' km', px+320, y);
+    ctx.fillText(fmtMMSS(t.tempoSeg), px+420, y);
+    ctx.fillText(fmtMMSS(t.paceReal)+'/km', px+540, y);
+    ctx.fillText(t.escadaria ? 'Sim' : '—', px+640, y);
+  });
+
+  canvas.toBlob((blob)=>{
+    const url = URL.createObjectURL(blob);
+    const a = document.createElement('a');
+    a.href = url;
+    a.download = `relatorio-corrida-${todayISO()}.png`;
+    a.click();
+    URL.revokeObjectURL(url);
+  });
+  showToast('📤 PNG gerado com sucesso.');
+});
+
+function roundRect(ctx,x,y,w,h,r){
+  ctx.beginPath();
+  ctx.moveTo(x+r,y);
+  ctx.arcTo(x+w,y,x+w,y+h,r);
+  ctx.arcTo(x+w,y+h,x,y+h,r);
+  ctx.arcTo(x,y+h,x,y,r);
+  ctx.arcTo(x,y,x+w,y,r);
+  ctx.closePath();
+}
+
+/* ============ INIT ============ */
+async function init(){
+  const [plano, corrida, natacao, calistenia, peso] = await Promise.all([
+    storageGet('plano', null),
+    storageGet('treinos-corrida', []),
+    storageGet('treinos-natacao', []),
+    storageGet('treinos-calistenia', []),
+    storageGet('treinos-peso', []),
+  ]);
+
+  // migra planos de versões anteriores (estrutura com 3 treinos genéricos, sem tempoAlvoSeg/dia)
+  const planoValido = plano && plano.length===12 && plano[0].treinos.length===2 && plano[0].treinos[0].tempoAlvoSeg;
+  state.plano = planoValido ? plano : gerarPlanoBase();
+  state.corrida = corrida || [];
+  state.natacao = natacao || [];
+  state.calistenia = calistenia || [];
+  state.peso = peso || [];
+
+  if(!planoValido){
+    await storageSet('plano', state.plano);
+    if(plano) showToast('🔄 Plano atualizado para o novo formato detalhado (sábado/domingo).');
+  }
+
+  renderTudo();
+}
+init();
+</script>
+</body>
+</html>
